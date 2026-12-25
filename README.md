@@ -64,4 +64,4 @@ Elige una fecha y una hora, o avanza y retrocede el tiempo a distintas velocidad
 
 Selecciona tu ubicación mediante GPS, coordenadas o un globo terrestre interactivo, con países, provincias y capitales. La resolución de zonas horarias funciona sin conexión.
 
-Desarrollada para Android con Kotlin y Jetpack Compose, Astrochic ofrece una interfaz multilingüe y personalizable para descubrir la conexión entre la Tierra, el tiempo y el cielo.
+Astrochic ofrece una interfaz multilingüe y personalizable para descubrir la conexión entre la Tierra, el tiempo y el cielo.
