@@ -35,7 +35,7 @@ Las constelaciones del zodiaco son las regiones del cielo que atraviesa el Sol e
 Las figuras dibujadas unen estrellas para facilitar su reconocimiento; aunque parezcan próximas desde la Tierra, sus estrellas pueden encontrarse a distancias muy diferentes.
 
 El anillo chino
-Inspirado en el reloj de los doce meridianos de la medicina tradicional china, divide el día solar en doce periodos de aproximadamente dos horas. Cada sector muestra el órgano o sistema asociado por esa tradición y el nombre del meridiano en pinyin; el periodo correspondiente queda resaltado.
+Inspirado en el reloj de los doce meridianos de la medicina tradicional china, divide el día solar en doce periodos de dos horas. Cada sector muestra el órgano o sistema asociado por esa tradición y el nombre del meridiano en pinyin; el periodo correspondiente queda resaltado.
 
 Es una referencia cultural y tradicional: no constituye una medición de la actividad de los órganos ni una herramienta de diagnóstico médico.
 
@@ -45,9 +45,15 @@ Explora el cielo mediante zoom y desplazamiento, con estrellas, constelaciones, 
 Puedes activar distintas referencias:
 
 Grilla de orientación: muestra el azimut —la dirección alrededor del horizonte— y la altura sobre él.
-Eclíptica: trayectoria aparente anual del Sol entre las estrellas y proyección del plano orbital terrestre. La Luna y los planetas suelen verse cerca de ella.
+
+Eclíptica:
+La eclíptica es el gran círculo de la esfera celeste que corresponde al plano de la órbita terrestre alrededor del Sol. Desde la Tierra, vemos al Sol recorrer esa línea entre las estrellas a lo largo del año: este movimiento aparente se debe a la traslación de nuestro planeta.
+
+No debe confundirse con el recorrido diario del Sol de este a oeste, producido principalmente por la rotación terrestre. La eclíptica atraviesa las constelaciones zodiacales y está inclinada aproximadamente 23,4° respecto al ecuador celeste. La Luna y los planetas suelen aparecer cerca de ella porque sus planos orbitales tienen inclinaciones relativamente pequeñas respecto al de la Tierra, aunque no se encuentran siempre sobre la línea.
 Ecuador celeste: proyección del ecuador terrestre sobre el cielo. Está inclinado unos 23,4° respecto a la eclíptica; sus intersecciones señalan los equinoccios.
+
 Refracción atmosférica: permite considerar la elevación aparente de los astros causada por la atmósfera, especialmente cerca del horizonte.
+
 Encuentra el norte usando el cielo, o utiliza el norte para encontrar los astros
 Con la ubicación, la fecha y la hora correctas, Astrochic calcula la posición de los astros respecto al norte geográfico, no solo al norte magnético.
 
